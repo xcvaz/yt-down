@@ -4,17 +4,16 @@ An interactive, retro-styled command-line interface (CLI) tool for downloading a
 
 ---
 
-
+```text
  ██╗   ██╗████████╗       ██████╗  ██████╗ ██╗    ██╗███╗   ██╗
  ╚██╗ ██╔╝╚══██╔══╝       ██╔══██╗██╔═══██╗██║    ██║████╗  ██║
   ╚████╔╝    ██║   ██████╗██║  ██║██║   ██║██║ █╗ ██║██╔██╗ ██║
    ╚██╔╝     ██║   ╚═════╝██║  ██║██║   ██║██║███╗██║██║╚██╗██║
     ██║      ██║          ██████╔╝╚██████╔╝╚███╔███╔╝██║ ╚████║
     ╚═╝      ╚═╝          ╚═════╝  ╚═════╝  ╚══╝╚══╝ ╚═╝  ╚═══╝
-  ::: YT-DOWN // TERMINAL MEDIA EXTRACTOR V2.0 :::
+  ::: YT-DOWN // TERMINAL YOUTUBE DONWNLOADER :::
 
-An interactive, retro-styled command-line interface (CLI) tool for downloading and converting YouTube videos and playlists into high-quality MP3s or MP4s. Built on top of the powerful `yt-dlp` library, this tool features multithreaded parallel downloading, smart playlist scraping, and zero-dependency ANSI terminal styling.
-
+```
 ---
 
 ## ⚡ Features
