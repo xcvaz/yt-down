@@ -1,9 +1,4 @@
 
-
-An interactive, retro-styled command-line interface (CLI) tool for downloading and converting YouTube videos and playlists into high-quality MP3s or MP4s. Built on top of the powerful `yt-dlp` library, this tool features multithreaded parallel downloading, smart playlist scraping, and zero-dependency ANSI terminal styling.
-
----
-
 ```text
  ██╗   ██╗████████╗       ██████╗  ██████╗ ██╗    ██╗███╗   ██╗
  ╚██╗ ██╔╝╚══██╔══╝       ██╔══██╗██╔═══██╗██║    ██║████╗  ██║
@@ -14,7 +9,6 @@ An interactive, retro-styled command-line interface (CLI) tool for downloading a
   ::: YT-DOWN // TERMINAL YOUTUBE DONWNLOADER :::
 
 ```
----
 
 ## ⚡ Features
 
@@ -25,7 +19,6 @@ An interactive, retro-styled command-line interface (CLI) tool for downloading a
 * **Two-Stage Playlist Scraper:** Performs a lightning-fast metadata "flat extraction" to grab playlist items before initiating background downloads, preventing long startup freezes.
 * **Fault-Tolerant Execution:** Automatically ignores private, deleted, or region-blocked videos in a playlist without crashing the application.
 
----
 
 ## 🛠️ Prerequisites
 
@@ -39,6 +32,4 @@ Before running the tool, ensure you have the following installed on your system:
 * **Windows (via Winget):** `winget install Gyan.FFmpeg`
 * **macOS (via Homebrew):** `brew install ffmpeg`
 * **Linux (Ubuntu/Debian):** `sudo apt update && sudo apt install ffmpeg`
-
----
 
